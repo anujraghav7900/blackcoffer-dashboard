@@ -1,6 +1,6 @@
 # 📊 Blackcoffer Visualization Dashboard
 
-A full-stack interactive data visualization dashboard built using the **MERN Stack**. The dashboard analyzes the provided JSON dataset by storing it in **MongoDB** and displaying meaningful insights through interactive charts and filters.
+A full-stack interactive data visualization dashboard built using the **MERN Stack**. The dashboard analyzes the provided JSON dataset by storing it in **MongoDB** and presenting meaningful insights through interactive charts and filters.
 
 > Developed as part of the Blackcoffer Visualization Dashboard Assignment.
 
@@ -8,19 +8,20 @@ A full-stack interactive data visualization dashboard built using the **MERN Sta
 
 # 🚀 Features
 
-- 📈 Interactive Dashboard
-- 📊 Multiple Data Visualizations
-- 🔍 Dynamic Filtering
-- 📱 Responsive UI
-- ⚡ Fast REST API using Express.js
-- 🗄️ MongoDB Database Integration
-- 🎨 Modern Dashboard Interface
+- Interactive Dashboard
+- Multiple Data Visualizations
+- Dynamic Filtering
+- Responsive User Interface
+- RESTful API using Express.js
+- MongoDB Database Integration
+- Interactive Charts and KPIs
 
 ---
 
 # 🛠 Tech Stack
 
 ## Frontend
+
 - React.js
 - Vite
 - Recharts
@@ -28,6 +29,7 @@ A full-stack interactive data visualization dashboard built using the **MERN Sta
 - CSS
 
 ## Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -37,7 +39,7 @@ A full-stack interactive data visualization dashboard built using the **MERN Sta
 
 # 📂 Project Structure
 
-```
+```text
 blackcoffer-dashboard/
 │
 ├── backend/
@@ -64,8 +66,6 @@ blackcoffer-dashboard/
 
 # 📊 Dashboard Visualizations
 
-The dashboard includes multiple visualizations:
-
 - Average Intensity by Sector
 - Average Likelihood by Region
 - Most Discussed Topics
@@ -87,11 +87,11 @@ The dashboard includes multiple visualizations:
 - Source
 - Country
 
-All filters work together to dynamically update every chart and KPI.
+All filters dynamically update the dashboard charts and KPI cards.
 
 ---
 
-# 📌 Key Performance Indicators (KPIs)
+# 📌 Dashboard KPIs
 
 - Total Records Matched
 - Average Intensity
@@ -112,15 +112,14 @@ cd blackcoffer-dashboard
 
 ---
 
-# Backend Setup
+## Backend Setup
 
 ```bash
 cd backend
-
 npm install
 ```
 
-Create `.env`
+Create a `.env` file:
 
 ```env
 PORT=5000
@@ -128,19 +127,19 @@ MONGO_URI=mongodb://127.0.0.1:27017/blackcoffer
 USE_LOCAL_JSON=false
 ```
 
-Import dataset into MongoDB
+Import the dataset into MongoDB:
 
 ```bash
 npm run import
 ```
 
-Start backend
+Start the backend:
 
 ```bash
 npm start
 ```
 
-Backend runs on
+Backend runs on:
 
 ```
 http://localhost:5000
@@ -148,17 +147,15 @@ http://localhost:5000
 
 ---
 
-# Frontend Setup
+## Frontend Setup
 
 ```bash
 cd frontend
-
 npm install
-
 npm run dev
 ```
 
-Frontend runs on
+Frontend runs on:
 
 ```
 http://localhost:3000
@@ -166,43 +163,37 @@ http://localhost:3000
 
 ---
 
-# API Endpoints
+# 🔗 API Endpoints
 
-## Get Records
+### Get Records
 
 ```
 GET /api/records
 ```
 
-Supports filters:
+Supported query parameters:
 
-```
-end_year
-topic
-sector
-region
-pestle
-source
-country
-```
+- `end_year`
+- `topic`
+- `sector`
+- `region`
+- `pestle`
+- `source`
+- `country`
 
-Example
+Example:
 
 ```
 GET /api/records?topic=oil&end_year=2018
 ```
 
----
-
-## Get Filter Values
+### Get Filter Values
 
 ```
 GET /api/records/filters
 ```
 
----
-
-## Dashboard Statistics
+### Get Dashboard Statistics
 
 ```
 GET /api/records/stats
@@ -210,7 +201,7 @@ GET /api/records/stats
 
 ---
 
-# MongoDB
+# 🗄️ Database
 
 The provided `jsondata.json` dataset is imported into MongoDB using:
 
@@ -218,19 +209,15 @@ The provided `jsondata.json` dataset is imported into MongoDB using:
 npm run import
 ```
 
-The dashboard reads all data directly from MongoDB through REST APIs.
+The backend reads data directly from MongoDB through REST APIs.
 
----
-
-# Development Mode
-
-For quick local testing without MongoDB, the project supports:
+For development purposes, the project also supports reading data directly from the JSON file by setting:
 
 ```env
 USE_LOCAL_JSON=true
 ```
 
-For the final assignment submission, use:
+For the final submission, keep:
 
 ```env
 USE_LOCAL_JSON=false
@@ -238,67 +225,33 @@ USE_LOCAL_JSON=false
 
 ---
 
-# Screenshots
+# 📷 Dashboard Preview
 
-Add screenshots of:
-
-- Dashboard Home
-- Filters
-- Charts
-- API Response
+Add screenshots here.
 
 Example:
 
-```
+```text
 screenshots/
-│── dashboard.png
-│── filters.png
-│── charts.png
+├── dashboard.png
+├── filters.png
+└── charts.png
 ```
 
 ---
 
-# Future Improvements
-
-- Authentication
-- Export Dashboard as PDF
-- Dark/Light Theme
-- Real-time Dashboard
-- Advanced Analytics
-- Search Suggestions
-
----
-
-# Assignment Requirements Covered
-
-- MongoDB Database
-- Node.js REST API
-- React Dashboard
-- Interactive Charts
-- Dynamic Filters
-- Responsive UI
-- Data Visualization
-- JSON Data Import
-- Dashboard KPIs
-
----
-
-# Author
+# 👨‍💻 Author
 
 **Anuj Raghav**
 
 B.Tech Computer Science Engineering
 
-GitHub
+**GitHub:** https://github.com/anujraghav7900
 
-https://github.com/anujraghav7900
-
-Email
-
-anujraghav7900@gmail.com
+**Email:** anujraghav7900@gmail.com
 
 ---
 
-# License
+# 📄 License
 
-This project was developed for the **Blackcoffer Visualization Dashboard Assignment** and is intended for educational purposes.
+This project was developed for educational purposes as part of the Blackcoffer Visualization Dashboard Assignment.
